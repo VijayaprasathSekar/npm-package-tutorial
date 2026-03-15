@@ -348,11 +348,13 @@ npm test
 
 ---
 
-### Step B7: Log In to GitHub Packages (Optional if .npmrc has token)
+### Step B7: Log In to GitHub Packages (Skip if .npmrc has token)
 
-**Why:** npm can authenticate either via `.npmrc` (token in file) or via `npm login` (credentials stored in `~/.npmrc`). If your project `.npmrc` has the token, you're already authenticated. Use `npm login --registry=...` when you prefer not to put the token in the project (e.g., on a shared machine).
+**Why:** When your project has `.npmrc` with the auth token (from Step B5), npm uses it automatically—no login needed. Every `npm publish` and `npm install` will read the token from `.npmrc`. You only need `npm login` if you chose not to put the token in the project (e.g., on a shared machine).
 
-You can skip this if `.npmrc` already has your token. Otherwise:
+**If you created `.npmrc` in Step B5:** Skip this step. Go directly to Step B8.
+
+**If you did not create `.npmrc`** (e.g., using a shared machine):
 
 ```bash
 npm login --registry=https://npm.pkg.github.com
