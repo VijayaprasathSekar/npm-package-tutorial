@@ -1,0 +1,15 @@
+# GitHub Packages Configuration
+# 
+# INSTRUCTIONS:
+# 1. Copy this file to .npmrc:  cp .npmrc.example .npmrc
+# 2. Replace YOUR-GITHUB-USERNAME with your GitHub username
+# 3. Replace YOUR_GITHUB_TOKEN with your Personal Access Token
+#
+# To create a token: GitHub → Settings → Developer settings → Personal access tokens
+# Required scopes: read:packages, write:packages, repo
+#
+# IMPORTANT: Add .npmrc to .gitignore if it contains your token!
+# (This project's .npmrc is in .gitignore - create it locally only)
+
+@YOUR-GITHUB-USERNAME:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=YOUR_GITHUB_TOKEN

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Development files
+*.test.js
+test.js
+tests/
+__tests__/
+*.spec.js
+coverage/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Git
+.git/
+.gitignore
+
+# NEVER include .npmrc with tokens in published package
+.npmrc
+
+# Environment
+.env
+.env.*

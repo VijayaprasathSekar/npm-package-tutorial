@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Development files
+*.test.js
+test.js
+tests/
+__tests__/
+*.spec.js
+coverage/
+.nyc_output/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Git
+.git/
+.gitignore
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Build artifacts (dist/ is included via "files" in package.json)
+build/
+*.tsbuildinfo
+
+# Documentation (optional - include README for npm page)
+# README.md

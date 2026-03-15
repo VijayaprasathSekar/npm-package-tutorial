@@ -1,0 +1,49 @@
+{
+  "name": "tutorial-awesome-utils",
+  "version": "1.0.0",
+  "description": "A sample public NPM package with React components - Tutorial example",
+  "main": "dist/index.umd.cjs",
+  "module": "dist/index.js",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.umd.cjs"
+    }
+  },
+  "scripts": {
+    "build": "vite build",
+    "test": "node test.js"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.3"
+  },
+  "keywords": [
+    "tutorial",
+    "react",
+    "components",
+    "npm-package"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/npm-package-tutorial.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/npm-package-tutorial/issues"
+  },
+  "homepage": "https://github.com/yourusername/npm-package-tutorial#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}
