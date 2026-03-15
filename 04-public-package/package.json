@@ -39,7 +39,7 @@
   "bugs": {
     "url": "https://github.com/yourusername/npm-package-tutorial/issues"
   },
-  "homepage": "https://github.com/yourusername/npm-package-tutorial#readme",
+  "homepage": "https://vijayaprasath1801.github.io/npm-package-tutorial/",
   "engines": {
     "node": ">=18.0.0"
   },

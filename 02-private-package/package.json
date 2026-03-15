@@ -42,6 +42,7 @@
     "url": "https://github.com/VijayaprasathSekar/npm-package-tutorial.git",
     "directory": "02-private-package"
   },
+  "homepage": "https://vijayaprasath1801.github.io/npm-package-tutorial/",
   "engines": {
     "node": ">=18.0.0"
   },
