@@ -2,6 +2,22 @@
 
 A complete, hands-on tutorial for publishing **public** and **private** NPM packages. Follow the guide line-by-line to publish successfully.
 
+## 📺 Interactive KT Session (Slides)
+
+**[https://vijayaprasath1801.github.io/npm-package-tutorial/](https://vijayaprasath1801.github.io/npm-package-tutorial/)**
+
+An interactive Knowledge Transfer presentation that walks through the entire publishing process. It includes step-by-step slides covering:
+
+- What is NPM and how registries work
+- Project setup and `package.json` essentials
+- Publishing to the **public** npm registry
+- Publishing to **private** registries (GitHub Packages, Verdaccio)
+- Authentication and `.npmrc` configuration
+- CI/CD automation with GitHub Actions
+- Best practices and security tips
+
+Use it as a visual guide alongside the written [PUBLISHING-GUIDE.md](./PUBLISHING-GUIDE.md).
+
 ## 📁 Project Structure
 
 ```
@@ -38,4 +54,4 @@ npm-package-tutorial/
 
 ---
 
-**Start here: [PUBLISHING-GUIDE.md](./PUBLISHING-GUIDE.md)**
+**Start here:** [PUBLISHING-GUIDE.md](./PUBLISHING-GUIDE.md) · **Or view the slides:** [vijayaprasath1801.github.io/npm-package-tutorial](https://vijayaprasath1801.github.io/npm-package-tutorial/)
