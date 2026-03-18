@@ -11,7 +11,7 @@
     }
   },
   "scripts": {
-    "build": "vite build",
+    "build": "node init && vite build",
     "test": "node test.js"
   },
   "peerDependencies": {
